@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# MNIST download artifacts (raw archives + extracted set).
+# data/test/ stays tracked — those are the curated PNGs for the demo.
+data/MNIST/
+data/raw/
+data/processed/
+
+script.md
+
+# Trained model weights
+*.pt
+*.pth
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+.pyright/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+.code-generator/
